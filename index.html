@@ -81,7 +81,7 @@ h1,h2,.num{font-family:Anybody,Impact,sans-serif;font-weight:900;font-stretch:13
 .cap small{font-size:14px;color:#5b5370}
 .pr{margin-top:auto;padding-top:8px;font-weight:700;font-size:18px}
 .pr s{font-weight:400;font-size:15px;color:#5b5370;margin-left:6px}
-.flags{position:absolute;top:0;left:0;display:flex;flex-direction:column;align-items:flex-start;pointer-events:none}
+.flags{position:absolute;top:236px;left:0;transform:translateY(-100%);display:flex;flex-direction:column;align-items:flex-start;pointer-events:none}
 .flags span{font-weight:700;font-size:14px;line-height:1;padding:7px 10px;background:var(--sun);color:var(--ink)}
 .flags .bye{background:var(--hot);color:#1b0502}
 .flags .off{background:var(--ink);color:#fff}
@@ -157,7 +157,7 @@ footer a{color:#fff}
 @media(max-width:560px){
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
  .pic{height:170px}.cap{padding:10px 10px 14px}.cap b{font-size:16px;overflow-wrap:break-word}
- .flags span{font-size:13px;padding:6px 7px}
+ .flags{top:170px}.flags span{font-size:13px;padding:6px 7px}
  .songs{grid-template-columns:minmax(0,1fr)}
  .band{padding:36px 0 44px}
 }
