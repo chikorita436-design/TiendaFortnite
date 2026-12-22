@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pavos al Día: la tienda de Fortnite de hoy</title>
+<meta name="description" content="La tienda de Fortnite completa, actualizada todos los días: estrenos, lo que llegó hoy, lo que se va y los descuentos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1230;--paper:#fff;--sun:#ffe03a;--hot:#ff4b3e;--a:#7fc4ff;--b:#2c5fd6;--band:#20409a;--on:#fff}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+body{margin:0;background:var(--ink);color:#fff;font:16px/1.5 Onest,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,p,ul{margin:0;padding:0}
+ul{list-style:none}
+h1,h2,.num{font-family:Anybody,Impact,sans-serif;font-weight:900;font-stretch:130%;line-height:.95}
+.w{width:min(1320px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.vb{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;border-radius:50%;background:radial-gradient(circle,#eafcff 0 26%,#36b6ee 28% 58%,#1473b8 60%)}
+
+/* barra */
+.top{background:var(--ink)}
+.top .w{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{font:900 21px/1 Anybody,Impact,sans-serif;font-stretch:125%;color:#fff;text-decoration:none;margin-right:auto}
+.mine{background:var(--sun);color:var(--ink);border:0;font-weight:700;min-height:44px;padding:0 18px;white-space:nowrap}
+
+/* portada */
+.hero{background:linear-gradient(100deg,var(--band) 35%,var(--b));color:var(--on);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:24px;min-height:min(640px,78vh)}
+.hero h1{font-size:clamp(42px,6.4vw,92px);text-wrap:balance}
+.date{font-size:20px;font-weight:500;margin-top:16px}
+.date::first-letter{text-transform:uppercase}
+.count{margin-top:28px}
+.count .num{font-size:clamp(34px,4.2vw,58px);font-variant-numeric:tabular-nums;font-stretch:100%}
+.count p{margin-top:6px}
+.lead{position:relative;aspect-ratio:1;width:100%;max-width:600px;justify-self:end;background:none;border:0;padding:0;color:inherit}
+.lead svg{position:absolute;inset:3%;width:94%;height:94%;transform:rotate(-90deg)}
+.lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 18px #0005)}
+.lead .tag{position:absolute;left:0;right:0;bottom:5%;margin:auto;width:fit-content;max-width:94%;background:#fff;color:var(--ink);padding:10px 18px;text-align:left;transform:rotate(-2deg)}
+.lead .tag b{display:block;font:900 20px/1.1 Anybody,Impact,sans-serif;font-stretch:115%}
+
+/* accesos rápidos */
+.quick{background:var(--sun);color:var(--ink)}
+.quick .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.quick button{background:none;border:0;border-left:2px solid var(--ink);text-align:left;padding:18px 20px;display:flex;align-items:center;gap:12px;min-height:84px;font-weight:700;line-height:1.2}
+.quick button:last-child{border-right:2px solid var(--ink)}
+.quick .num{font-size:40px;font-stretch:100%}
+.quick button:hover,.quick button[aria-pressed=true]{background:var(--ink);color:var(--sun)}
+.quick button:focus-visible{outline-color:var(--ink);outline-offset:-6px}
+
+/* herramientas */
+.tools{position:sticky;top:0;z-index:5;background:var(--ink)}
+.row{display:flex;gap:10px;padding-block:12px 8px;align-items:center}
+.row input,.row select{background:#fff;color:var(--ink);border:0;border-radius:0;min-height:44px;padding:0 14px;font-size:16px}
+#q{flex:1 1 220px}
+.have{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.have input{width:124px}
+.secs{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.secs a{flex:none;color:#fff;text-decoration:none;padding:9px 13px;font-weight:500;background:#ffffff1c}
+.secs a:hover{background:#fff;color:var(--ink)}
+
+/* franjas: cada sección usa sus colores del día */
+.band{background:var(--band);color:var(--on);padding:52px 0 60px}
+.band header{display:flex;align-items:baseline;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;margin-bottom:24px}
+.band h2{font-size:clamp(30px,4.6vw,62px);overflow-wrap:break-word;max-width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));gap:14px;grid-auto-flow:dense}
+.t2{grid-column:span 2}
+.card{position:relative;display:flex;flex-direction:column;background:#fff;color:var(--ink);clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+.open{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;flex:1;width:100%}
+.open:focus-visible{outline:4px solid var(--hot);outline-offset:-4px}
+.pic{height:236px;background:radial-gradient(circle at 50% 38%,var(--a),var(--b) 85%);overflow:hidden;display:block}
+.pic img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .2s}
+.open:hover .pic img{transform:scale(1.07)}
+.cap{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
+.cap b{font-size:17px;line-height:1.2;text-wrap:balance}
+.cap small{font-size:14px;color:#5b5370}
+.pr{margin-top:auto;padding-top:8px;font-weight:700;font-size:18px}
+.pr s{font-weight:400;font-size:15px;color:#5b5370;margin-left:6px}
+.flags{position:absolute;top:0;left:0;display:flex;flex-direction:column;align-items:flex-start;pointer-events:none}
+.flags span{font-weight:700;font-size:14px;line-height:1;padding:7px 10px;background:var(--sun);color:var(--ink)}
+.flags .bye{background:var(--hot);color:#1b0502}
+.flags .off{background:var(--ink);color:#fff}
+.star{position:absolute;top:0;right:0;width:44px;height:44px;border:0;background:#fff;color:var(--ink);display:grid;place-items:center;padding:0}
+.star svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.star[aria-pressed=true]{background:var(--sun)}
+.star[aria-pressed=true] svg{fill:currentColor}
+.star:focus-visible{outline-color:var(--hot);outline-offset:-4px}
+
+/* música */
+.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:8px}
+.song{display:flex;background:#fff;color:var(--ink);position:relative}
+.song .open{flex-direction:row;align-items:center;gap:12px;padding-right:50px}
+.song img{width:68px;height:68px;object-fit:cover;flex:none}
+.song b,.song small{display:block;line-height:1.25}
+.song small{color:#5b5370;font-size:14px}
+.song i{font-style:normal;font-weight:700;margin-left:auto;white-space:nowrap}
+.more{margin-top:18px;background:var(--on);color:var(--band);border:0;font-weight:700;min-height:48px;padding:0 22px}
+
+.msg{padding:80px 0;max-width:620px}
+.msg h2{font-size:36px;margin-bottom:14px}
+.msg button{margin-top:20px;background:var(--sun);color:var(--ink);border:0;min-height:48px;padding:0 22px;font-weight:700}
+.stale{background:var(--hot);color:#1b0502;padding:10px 0;font-weight:500}
+
+/* ventanas */
+dialog{border:0;padding:0;background:#fff;color:var(--ink);width:min(980px,100% - 24px);max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:#1b1230d9}
+.x{position:absolute;right:0;top:0;width:48px;height:48px;border:0;background:var(--ink);color:#fff;font-size:26px;line-height:1;z-index:2}
+.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.stage{background:radial-gradient(circle at 50% 40%,var(--a),var(--b) 85%);display:flex;flex-direction:column}
+.stage>img{width:100%;aspect-ratio:1;object-fit:contain;margin:auto}
+.th{display:flex;gap:6px;padding:10px;overflow-x:auto}
+.th button{flex:none;width:62px;height:62px;padding:0;border:3px solid #fff0;background:#ffffff59}
+.th button[aria-pressed=true]{border-color:#fff}
+.th img{width:100%;height:100%;object-fit:contain}
+.info{padding:30px 28px;display:flex;flex-direction:column;gap:14px}
+.info h2{font-size:32px;padding-right:34px;overflow-wrap:break-word}
+.info .pr{margin:0;padding:0;font-size:26px}
+.items li{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid #dcd8e6}
+.items img{width:56px;height:56px;object-fit:contain;background:#ece9f4;flex:none}
+.items b,.items small{display:block;line-height:1.3}
+.items small{color:#5b5370;font-size:14px}
+.items .pr{margin-left:auto;font-size:16px;white-space:nowrap}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.acts button,.acts a{background:var(--ink);color:#fff;border:0;min-height:48px;padding:0 18px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
+.acts .alt{background:var(--sun);color:var(--ink)}
+.list{padding:28px}
+.list h2{font-size:32px;margin-bottom:12px;padding-right:40px}
+.sum{background:var(--sun);padding:14px 16px;margin:16px 0;font-weight:700}
+.list h3{margin:20px 0 6px;font-size:18px}
+.rm{background:none;border:0;text-decoration:underline;min-height:44px;padding:0 6px}
+
+footer{padding:44px 0 60px;color:#d5cfe6}
+footer p{max-width:74ch}
+footer p+p{margin-top:10px}
+footer a{color:#fff}
+
+@media(max-width:860px){
+ html{scroll-padding-top:180px}
+ .hero .w{grid-template-columns:minmax(0,1fr);padding-block:32px 24px;gap:8px}
+ .lead{justify-self:center;max-width:430px}
+ .quick .w{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ .quick button{padding:12px 16px;min-height:68px;border:0;border-bottom:2px solid var(--ink)}
+ .quick button:nth-child(odd){border-right:2px solid var(--ink)}
+ .quick button:last-child{border-right:0}
+ .quick .num{font-size:30px}
+ .row{flex-wrap:wrap;gap:8px}
+ #q{flex:1 1 100%}.row select{flex:1 1 0;padding:0 8px}.have{flex:1 1 0}.have input{width:100%}.have .lbl{display:none}
+ .det{grid-template-columns:minmax(0,1fr)}
+ .stage>img{max-height:44vh}
+ .info{padding:22px 18px}
+}
+@media(max-width:560px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .pic{height:170px}.cap{padding:10px 10px 14px}.cap b{font-size:16px;overflow-wrap:break-word}
+ .flags span{font-size:13px;padding:6px 7px}
+ .songs{grid-template-columns:minmax(0,1fr)}
+ .band{padding:36px 0 44px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="w"><a class="brand" href="#inicio">Pavos al Día</a><button class="mine" id="mine">Mi lista (<span id="mineN">0</span>)</button></div></div>
+
+<section class="hero" id="inicio"><div class="w">
+  <div>
+    <h1>La tienda<br>Fortnite<br>de hoy</h1>
+    <p class="date" id="date">Cargando la tienda</p>
+    <div class="count"><div class="num" id="clock" role="timer">--:--:--</div><p>para que cambie la tienda. En tu hora, a las <b id="local"></b>.</p></div>
+  </div>
+  <button class="lead" id="lead" hidden></button>
+</div></section>
+
+<section class="quick" aria-label="Novedades"><div class="w" id="quick">
+  <button data-f="new" aria-pressed="false"><span class="num">0</span>llegaron hoy</button>
+  <button data-f="debut" aria-pressed="false"><span class="num">0</span>son estrenos</button>
+  <button data-f="bye" aria-pressed="false"><span class="num">0</span>se van hoy</button>
+  <button data-f="off" aria-pressed="false"><span class="num">0</span>con descuento</button>
+</div></section>
+
+<div class="tools"><div class="w">
+  <div class="row">
+    <input id="q" type="search" placeholder="Busca una skin, gesto o canción" aria-label="Buscar en la tienda">
+    <select id="type" aria-label="Tipo de objeto"><option value="">Todo</option></select>
+    <select id="sort" aria-label="Orden"><option value="">Por sección</option><option value="up">Más baratos</option><option value="down">Más caros</option></select>
+    <label class="have"><span class="lbl">Tengo</span><input id="have" type="number" min="0" step="100" inputmode="numeric" placeholder="Pavos" aria-label="Cuántos pavos tengo"></label>
+  </div>
+  <nav class="secs" id="secs" aria-label="Secciones de la tienda"></nav>
+</div></div>
+
+<div id="stale" class="stale" hidden><div class="w"></div></div>
+<main id="main"><div class="w msg"><h2>Cargando la tienda</h2><p>Estamos trayendo las ofertas de hoy.</p></div></main>
+
+<footer><div class="w">
+  <p>Página hecha por fans. No está afiliada ni respaldada por Epic Games. Fortnite, sus personajes e imágenes son de Epic Games y de sus respectivos dueños.</p>
+  <p>Datos e imágenes de <a href="https://fortnite-api.com" rel="noopener">Fortnite-API.com</a>. Los precios están en pavos (V-Bucks). Las compras se hacen solo dentro del juego: aquí nunca te pediremos tu cuenta.</p>
+</div></footer>
+
+<dialog id="dlg" aria-label="Detalle"></dialog>
+
+<script>
+{
+/* ============ CONFIGURACIÓN ============ */
+const FUENTES = [
+  'https://fortnite-api.com/v2/shop?language=es-419', // directo
+  '/api/tienda'                                       // respaldo (vercel.json)
+];
+const DIA = 864e5;
+
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const n = v => Number(v).toLocaleString('es-CL', {useGrouping: 'always'});
+const url = u => /^https:\/\//.test(u || '') ? esc(u) : '';
+const plain = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} }
+};
+const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.9 6.2.8-4.6 4.4 1.2 6.4L12 17.4 6.4 20.5l1.2-6.4L3 9.7l6.2-.8z"/></svg>';
+
+let offers = [], byKey = {}, shopDate = '', filter = '', openSongs = false;
+let mine = store.get('pavos-lista', {});
+
+/* ============ LECTURA DE DATOS ============ */
+const TIPOS = {outfit:'Atuendos', emote:'Gestos', pickaxe:'Picos', backpack:'Mochilas', glider:'Alas delta', wrap:'Papeles', shoe:'Calzado', sidekick:'Compañeros'};
+
+function hex(c, d) { return /^[0-9a-f]{6}/i.test(c || '') ? '#' + c.slice(0, 6) : d }
+function onColor(h) {
+  const [r, g, b] = [1, 3, 5].map(i => { const v = parseInt(h.slice(i, i + 2), 16) / 255; return v <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 });
+  return .2126 * r + .7152 * g + .0722 * b > .19 ? '#1b1230' : '#ffffff';
+}
+function paint(o) { return `--a:${o.c1};--b:${o.c2};--band:${o.band};--on:${o.on}` }
+
+function parse(e) {
+  // La API a veces traduce mal un nombre ("no"): ahí se usa el original en inglés
+  const dev = (e.devName || '').replace(/^\[VIRTUAL\]/, '').replace(/ for -?\d+ \w+$/, '').split(/, (?=\d+ x )/).map(s => s.replace(/^\d+ x /, ''));
+  const items = [
+    ...(e.brItems || []).map((x, i) => ({...x, name: /^(no|sí|si|tbd)$/i.test(x.name || '') && dev[i] ? dev[i] : x.name, img: x.images?.featured || x.images?.icon || x.images?.smallIcon, ico: x.images?.smallIcon || x.images?.icon})),
+    ...[...(e.cars || []), ...(e.instruments || []), ...(e.legoKits || []), ...(e.beans || [])].map(x => ({...x, img: x.images?.large || x.images?.wide || x.images?.small || x.image, ico: x.images?.small || x.images?.large || x.image})),
+    ...(e.tracks || []).map(x => ({...x, name: x.title, description: [x.artist, x.album, x.releaseYear].filter(Boolean).join(', '), img: x.albumArt, ico: x.albumArt, track: true}))
+  ];
+  if (!items.length) return null;
+  const a = items[0];
+  const renders = (e.newDisplayAsset?.renderImages || []).filter(r => !r.productTag || r.productTag === 'Product.BR').map(r => r.image);
+  const imgs = [...new Set([e.bundle?.image, ...renders, ...items.map(i => i.img)].filter(Boolean))];
+  const c = e.colors || {};
+  const c1 = hex(c.color1, '#7fc4ff'), c2 = hex(c.color3 || c.color2, '#2c5fd6'), band = hex(c.textBackgroundColor, c2);
+  const song = !!a.track && !e.bundle, car = !!e.cars?.length && !e.brItems?.length;
+  const v = a.type?.value || '';
+  const inT = Date.parse(e.inDate), day = Date.parse(shopDate);
+  const added = Math.max(...items.map(i => Date.parse(i.added) || 0));
+  return {
+    key: e.bundle ? 'b:' + e.bundle.name : 'i:' + (a.id || a.name), id: e.offerId,
+    name: e.bundle?.name || a.name || 'Sin nombre', items, imgs, song,
+    kind: e.bundle ? 'Lote' : song ? a.artist : a.type?.displayValue || '',
+    cat: e.bundle ? 'Lotes' : a.track ? 'Música' : car ? 'Autos' : TIPOS[v] || 'Otros',
+    price: e.finalPrice, was: e.regularPrice, tag: e.offerTag?.text?.trim(), gift: e.giftable,
+    out: Date.parse(e.outDate), c1, c2, band, on: onColor(band),
+    sec: e.layout?.name?.trim() || (car ? 'Autos' : 'Más ofertas'), secId: e.layout?.id || (car ? 'autos' : 'mas'),
+    rank: e.layout?.rank ?? 0, order: e.layoutId || '', prio: e.sortPriority || 0,
+    wide: /Size_[2-9]/.test(e.tileSize || ''),
+    new: inT === day,
+    debut: day - inT <= 7 * DIA && added > 0 && inT - added <= 21 * DIA,
+    bye: Date.parse(e.outDate) < day + DIA,
+    off: e.finalPrice < e.regularPrice,
+    text: plain([e.bundle?.name, e.layout?.name, ...items.flatMap(i => [i.name, i.artist, i.set?.value, i.series?.value])].filter(Boolean).join(' '))
+  };
+}
+
+async function fetchShop() {
+  for (const u of FUENTES) {
+    try {
+      const r = await fetch(u, {cache: 'no-cache'});
+      const j = r.ok && await r.json();
+      if (j?.data?.entries?.length) return j.data;
+    } catch {}
+  }
+  return null;
+}
+
+async function load() {
+  let d = await fetchShop();
+  const live = !!d;
+  if (!d && !offers.length) d = store.get('pavos-tienda', null);
+  if (!d) { if (!offers.length) fail(); return }
+  if (live) store.set('pavos-tienda', d);
+  if (d.date === shopDate && offers.length) return;
+  shopDate = d.date;
+  offers = d.entries.map(parse).filter(Boolean)
+    .sort((a, b) => b.rank - a.rank || (+(b.order.split('.')[1]) || 0) - (+(a.order.split('.')[1]) || 0) || b.prio - a.prio);
+  byKey = Object.fromEntries(offers.map(o => [o.key, o]));
+  $('#stale').hidden = live;
+  $('#stale .w').textContent = 'No pudimos conectar. Estás viendo la última tienda que se guardó en este equipo.';
+  $('#date').textContent = new Date(shopDate).toLocaleDateString('es', {weekday:'long', day:'numeric', month:'long', year:'numeric', timeZone:'UTC'}) + `, ${n(offers.length)} ofertas`;
+  document.querySelectorAll('#quick button').forEach(b => b.firstElementChild.textContent = offers.filter(o => o[b.dataset.f]).length);
+  const cur = $('#type').value, cats = [...new Set(offers.map(o => o.cat))].sort();
+  $('#type').innerHTML = '<option value="">Todo</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
+  if (cats.includes(cur)) $('#type').value = cur;
+  hero(); render(); count();
+}
+
+function fail() {
+  $('#date').textContent = 'Sin conexión con la tienda';
+  $('#main').innerHTML = '<div class="w msg"><h2>No se pudo cargar la tienda</h2><p>Revisa tu conexión e inténtalo de nuevo. Si estás viendo esto en una vista previa, abre la página en tu navegador: algunas vistas previas bloquean los datos externos.</p><button data-retry>Reintentar</button></div>';
+}
+
+/* ============ PINTADO ============ */
+const price = o => `<span class="vb" aria-hidden="true"></span> ${n(o.price)}${o.off ? `<s>${n(o.was)}</s>` : ''}`;
+const star = o => `<button class="star" data-star="${esc(o.key)}" aria-pressed="${!!mine[o.key]}" aria-label="Guardar ${esc(o.name)} en mi lista">${STAR}</button>`;
+
+function card(o) {
+  if (o.song) return `<li class="song"><button class="open" data-open="${esc(o.id)}"><img loading="lazy" alt="" src="${url(o.imgs[0])}"><span><b>${esc(o.name)}</b><small>${esc(o.kind)}</small></span><i>${price(o)}</i></button>${star(o)}</li>`;
+  const f = [o.debut ? '<span>Estreno</span>' : o.new ? '<span>Llegó hoy</span>' : '', o.bye ? '<span class="bye">Se va hoy</span>' : '', o.off ? `<span class="off">Ahorras ${n(o.was - o.price)}</span>` : ''].join('');
+  return `<li class="card ${o.wide ? 't2' : ''}" style="${paint(o)}"><button class="open" data-open="${esc(o.id)}"><span class="pic"><img loading="lazy" alt="" src="${url(o.imgs[0])}" data-alt="${url(o.items[0].ico)}"></span><span class="cap"><b>${esc(o.name)}</b><small>${esc(o.kind)}${o.items.length > 1 ? `, ${o.items.length} objetos` : ''}</small><span class="pr">${price(o)}</span></span></button><span class="flags">${f}</span>${star(o)}</li>`;
+}
+
+function hero() {
+  const big = o => (o.imgs.length && !o.song && o.cat !== 'Autos' ? 1 : -9) + (o.debut ? 4 : 0) + (o.new ? 3 : 0) + (o.cat === 'Atuendos' ? 2 : 0) + (o.cat === 'Lotes' ? 1.5 : 0) + o.price / 5000;
+  const o = [...offers].sort((a, b) => big(b) - big(a))[0], el = $('#lead');
+  document.querySelector('.hero').style.cssText = paint(o);
+  el.dataset.open = o.id;
+  el.hidden = false;
+  el.innerHTML = `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="${o.c1}" stroke="#ffffff55" stroke-width="3"/><circle id="ring" cx="50" cy="50" r="47" fill="none" stroke="#ffe03a" stroke-width="3" pathLength="100"/></svg><img alt="" src="${url(o.imgs[0])}" data-alt="${url(o.items[0].ico)}"><span class="tag"><b>${esc(o.name)}</b>${price(o)}</span>`;
+  tick();
+}
+
+function render() {
+  const q = plain($('#q').value.trim()), ty = $('#type').value, so = $('#sort').value, have = $('#have').value === '' ? Infinity : +$('#have').value;
+  const on = !!(q || ty || filter || have < Infinity);
+  const L = offers.filter(o => (!q || o.text.includes(q)) && (!ty || o.cat === ty) && (!filter || o[filter]) && o.price <= have);
+  document.querySelectorAll('#quick button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === filter));
+  if (!L.length) {
+    $('#secs').innerHTML = '';
+    $('#main').innerHTML = '<div class="w msg"><h2>Hoy no hay nada así</h2><p>Prueba con otra búsqueda o quita los filtros para ver la tienda completa.</p><button data-clear>Ver toda la tienda</button></div>';
+    return;
+  }
+  const groups = new Map();
+  for (const o of L) { const k = so ? 'todo' : o.secId; groups.has(k) || groups.set(k, []); groups.get(k).push(o) }
+  if (so) groups.get('todo').sort((a, b) => so === 'up' ? a.price - b.price : b.price - a.price);
+  let i = 0, nav = '', html = '';
+  for (const [k, g] of groups) {
+    const id = 's' + i++, first = g[0], title = so ? (so === 'up' ? 'De menor a mayor precio' : 'De mayor a menor precio') : first.sec;
+    const songs = g.filter(o => o.song), rest = g.filter(o => !o.song), all = openSongs || on;
+    nav += `<a href="#${id}">${esc(title)}</a>`;
+    html += `<section class="band" id="${id}" style="${paint(first)}"><div class="w"><header><h2>${esc(title)}</h2><p>${g.length === 1 ? '1 oferta' : n(g.length) + ' ofertas'}</p></header>`
+      + (rest.length ? `<ul class="grid">${rest.map(card).join('')}</ul>` : '')
+      + (songs.length ? `<ul class="songs"${rest.length ? ' style="margin-top:14px"' : ''}>${(all ? songs : songs.slice(0, 12)).map(card).join('')}</ul>` : '')
+      + (!all && songs.length > 12 ? `<button class="more" data-songs>Ver las ${songs.length} canciones</button>` : '') + '</div></section>';
+  }
+  $('#secs').innerHTML = (on ? '<a href="#" data-clear>Quitar filtros</a>' : '') + (so ? '' : nav);
+  $('#main').innerHTML = html;
+}
+
+/* ============ DETALLE Y LISTA ============ */
+const dlg = $('#dlg');
+const when = o => {
+  const d = Math.ceil((o.out - Date.now()) / DIA);
+  const f = new Date(o.out + 1).toLocaleString('es', {day:'numeric', month:'long', hour:'2-digit', minute:'2-digit'});
+  return d <= 1 ? `Última oportunidad: se va el ${f}.` : `Disponible hasta el ${f}.`;
+};
+function detail(id) {
+  const o = offers.find(x => x.id === id); if (!o) return;
+  const a = o.items[0], vid = o.items.map(i => i.showcaseVideo).find(v => /^[\w-]{6,20}$/.test(v || ''));
+  dlg.style.cssText = paint(o);
+  dlg.innerHTML = `<button class="x" data-close aria-label="Cerrar">×</button><div class="det"><div class="stage"><img id="big" alt="${esc(o.name)}" src="${url(o.imgs[0])}" data-alt="${url(a.ico)}">${o.imgs.length > 1 ? `<div class="th">${o.imgs.map((u, i) => `<button data-img="${url(u)}" aria-pressed="${!i}" aria-label="Imagen ${i + 1}"><img loading="lazy" alt="" src="${url(u)}"></button>`).join('')}</div>` : ''}</div>
+  <div class="info"><h2>${esc(o.name)}</h2><p class="pr">${price(o)}</p>${o.tag ? `<p><b>${esc(o.tag)}</b></p>` : ''}<p>${when(o)} ${o.gift ? 'Se puede regalar.' : 'No se puede regalar.'}</p>
+  <ul class="items">${o.items.map(i => `<li><img loading="lazy" alt="" src="${url(i.ico)}"><span><b>${esc(i.name)}</b><small>${esc([i.type?.displayValue, i.rarity?.displayValue].filter(Boolean).join(', '))}</small><small>${esc(i.description)}</small>${i.introduction?.text ? `<small>${esc(i.introduction.text)}</small>` : ''}${i.bpm ? `<small>${i.bpm} BPM, ${Math.floor(i.duration / 60)}:${String(i.duration % 60).padStart(2, '0')} min</small>` : ''}</span></li>`).join('')}</ul>
+  <div class="acts"><button class="alt" data-star="${esc(o.key)}" data-txt>${mine[o.key] ? 'Quitar de mi lista' : 'Guardar en mi lista'}</button>${vid ? `<a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener">Ver video</a>` : ''}</div></div></div>`;
+  dlg.open || dlg.showModal(); dlg.scrollTop = 0;
+}
+function list() {
+  const all = Object.entries(mine), now = all.filter(([k]) => byKey[k]), no = all.filter(([k]) => !byKey[k]);
+  const sum = now.reduce((s, [k]) => s + byKey[k].price, 0), have = +$('#have').value || 0;
+  const li = ([k, m]) => { const o = byKey[k]; return `<li><img loading="lazy" alt="" src="${url(o ? o.imgs[0] : m.img)}"><span><b>${esc(m.name)}</b><small>${o ? (o.bye ? 'Se va hoy' : 'Está en la tienda') : 'Hoy no está en la tienda'}</small></span><span class="pr"><span class="vb"></span> ${n(o ? o.price : m.price)}</span><button class="rm" data-star="${esc(k)}" data-inlist aria-label="Quitar ${esc(m.name)}">Quitar</button></li>` };
+  dlg.innerHTML = `<button class="x" data-close aria-label="Cerrar">×</button><div class="list"><h2>Mi lista</h2>`
+    + (all.length ? (now.length ? `<p class="sum">Comprar todo lo que está hoy cuesta ${n(sum)} pavos.${have ? (have >= sum ? ` Te alcanza y te sobran ${n(have - sum)}.` : ` Te faltan ${n(sum - have)}.`) : ''}</p><h3>Disponible hoy</h3><ul class="items">${now.map(li).join('')}</ul>` : '')
+    + (no.length ? `<h3>Esperando que vuelva</h3><ul class="items">${no.map(li).join('')}</ul>` : '')
+    : '<p>Toca la estrella de cualquier objeto para guardarlo. Cuando vuelva a la tienda, aparecerá aquí como disponible.</p>') + '</div>';
+  dlg.open || dlg.showModal();
+}
+function count() { $('#mineN').textContent = Object.keys(mine).length }
+function toggle(k) {
+  if (mine[k]) delete mine[k];
+  else { const o = byKey[k]; if (o) mine[k] = {name: o.name, img: o.imgs[0], price: o.price} }
+  store.set('pavos-lista', mine); count();
+  document.querySelectorAll('.star').forEach(s => s.dataset.star === k && s.setAttribute('aria-pressed', !!mine[k]));
+}
+function clear() { filter = ''; $('#q').value = $('#type').value = $('#sort').value = $('#have').value = ''; store.set('pavos-saldo', ''); render() }
+function toTop() { const y = $('.tools').previousElementSibling.getBoundingClientRect().bottom + scrollY; scrollTo({top: y}) }
+
+/* ============ EVENTOS ============ */
+document.addEventListener('click', e => {
+  if (e.target === dlg) return dlg.close();
+  const b = e.target.closest('button,a'); if (!b) return;
+  const d = b.dataset;
+  if (d.star) { toggle(d.star); if ('txt' in d) b.textContent = mine[d.star] ? 'Quitar de mi lista' : 'Guardar en mi lista'; if ('inlist' in d) list() }
+  else if (d.open) detail(d.open);
+  else if (d.img) { $('#big').src = b.dataset.img; b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)) }
+  else if (d.f) { filter = filter === d.f ? '' : d.f; render(); toTop() }
+  else if ('close' in d) dlg.close();
+  else if ('songs' in d) { openSongs = true; render() }
+  else if ('clear' in d) { e.preventDefault(); clear(); toTop() }
+  else if ('retry' in d) { b.textContent = 'Reintentando'; load() }
+  else if (b.id === 'mine') list();
+});
+let wait; $('#q').addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(render, 160) });
+$('#have').addEventListener('input', e => { store.set('pavos-saldo', e.target.value); clearTimeout(wait); wait = setTimeout(render, 160) });
+$('#type').addEventListener('change', render);
+$('#sort').addEventListener('change', render);
+// Si una imagen falla, prueba el ícono; si también falla, la oculta
+document.addEventListener('error', e => { const t = e.target; if (t.tagName !== 'IMG') return; const alt = t.dataset.alt; if (alt) { t.dataset.alt = ''; t.src = alt } else t.style.visibility = 'hidden' }, true);
+
+/* ============ RELOJ: la tienda cambia a las 00:00 UTC ============ */
+const next = () => (Math.floor(Date.now() / DIA) + 1) * DIA;
+function tick() {
+  const s = Math.floor((next() - Date.now()) / 1000);
+  $('#clock').textContent = [s / 3600, s / 60 % 60, s % 60].map(v => String(Math.floor(v)).padStart(2, '0')).join(':');
+  const r = $('#ring'); if (r) r.setAttribute('stroke-dasharray', `${s / 864} 100`);
+}
+const old = () => shopDate && Date.parse(shopDate) < next() - DIA;
+$('#local').textContent = new Date(next()).toLocaleTimeString('es', {hour: '2-digit', minute: '2-digit'});
+$('#have').value = store.get('pavos-saldo', '');
+setInterval(tick, 1000); tick();
+setInterval(() => old() && load(), 60000);
+document.addEventListener('visibilitychange', () => !document.hidden && old() && load());
+count(); load();
+}
+</script>
+</body>
+</html>

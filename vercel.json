@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/tienda", "destination": "https://fortnite-api.com/v2/shop?language=es-419" }
+  ]
+}
